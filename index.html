@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#336b42"><meta name="description" content="Play Funergy: a multilingual energy quiz with instant answers and explanations.">
+<title>Funergy — Energy Quiz</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="questions.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+ <button id="brand" class="brand" aria-label="Funergy home"><img src="assets/logo-full.png" alt="Funergy" width="205" height="68"></button>
+ <div class="language-wrap"><label for="language" id="language-label">Language</label><div class="select-wrap"><select id="language"><option value="en">English</option><option value="it">Italiano</option><option value="de">Deutsch</option><option value="gr">Ελληνικά</option></select></div></div>
+</header>
+<main id="app"></main>
+<footer><span id="footer-note"></span><button id="about-button" class="text-button"></button></footer>
+<dialog id="about-dialog" aria-labelledby="about-title"><h2 id="about-title"></h2><p id="about-text"></p><p id="about-data"></p><button id="close-about" class="primary"></button></dialog>
+<noscript><p>This quiz needs JavaScript. Enable it in your browser and reload the page.</p></noscript>
+</body></html>
