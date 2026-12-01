@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#336b42"><meta name="description" content="Play Funergy: a multilingual energy quiz with instant answers and explanations.">
 <title>Funergy — Energy Quiz</title>
 <link rel="stylesheet" href="styles.css">
-<script defer src="questions.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+<script defer src="questions.js"></script><script defer src="engine.js"></script><script defer src="vendor/jsQR-1.4.0.js"></script><script defer src="scanner.js"></script><script defer src="scanner-ui.js"></script><script defer src="app.js"></script>
 </head>
 <body>
 <header class="topbar">
@@ -15,5 +15,13 @@
 <main id="app"></main>
 <footer><span id="footer-note"></span><button id="about-button" class="text-button"></button></footer>
 <dialog id="about-dialog" aria-labelledby="about-title"><h2 id="about-title"></h2><p id="about-text"></p><p id="about-data"></p><button id="close-about" class="primary"></button></dialog>
+<dialog id="scan-dialog" class="scan-dialog" aria-labelledby="scan-title" aria-describedby="scan-intro">
+ <h2 id="scan-title"></h2><p id="scan-intro"></p>
+ <div id="scan-view" class="scan-view"><video id="scan-video" autoplay muted playsinline></video><span class="scan-frame" aria-hidden="true"></span></div>
+ <canvas id="scan-canvas" hidden></canvas>
+ <p id="scan-status" class="scan-status" role="status" aria-live="polite"></p>
+ <div class="scan-actions"><button id="scan-camera" class="primary"></button><button id="scan-image" class="secondary"></button><button id="scan-cancel" class="text-button" autofocus></button></div>
+ <input id="scan-file" type="file" accept="image/*" hidden><p id="scan-privacy" class="scan-privacy"></p>
+</dialog>
 <noscript><p>This quiz needs JavaScript. Enable it in your browser and reload the page.</p></noscript>
 </body></html>
